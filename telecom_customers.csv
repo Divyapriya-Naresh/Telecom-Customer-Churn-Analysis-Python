@@ -1,0 +1,501 @@
+Customer_ID,Gender,Senior_Citizen,Tenure_Months,Monthly_Charges,Contract,Internet_Service,Tech_Support,Payment_Method,Total_Charges,Churn
+1001,Male,No,51,1419,Month-to-Month,Fiber Optic,Yes,Debit Card,72369,No
+1002,Female,No,70,1115,One Year,DSL,No,Cash,78050,No
+1003,Male,No,6,683,Month-to-Month,No,Yes,Credit Card,4098,No
+1004,Male,No,67,1465,One Year,Fiber Optic,No,Cash,98155,No
+1005,Male,Yes,7,930,Month-to-Month,DSL,Yes,Cash,6510,Yes
+1006,Female,No,51,391,Month-to-Month,Fiber Optic,No,UPI,19941,Yes
+1007,Male,No,72,1240,Month-to-Month,No,No,Cash,89280,Yes
+1008,Male,No,42,723,One Year,DSL,Yes,Cash,30366,No
+1009,Male,No,64,1117,One Year,Fiber Optic,Yes,Credit Card,71488,No
+1010,Female,Yes,15,600,Month-to-Month,No,Yes,Credit Card,9000,Yes
+1011,Male,No,29,1085,Month-to-Month,Fiber Optic,Yes,UPI,31465,No
+1012,Male,No,33,904,One Year,No,No,Cash,29832,No
+1013,Male,Yes,27,221,Month-to-Month,No,No,UPI,5967,Yes
+1014,Male,No,36,673,Month-to-Month,DSL,Yes,Cash,24228,No
+1015,Female,No,29,1343,Two Year,No,No,Debit Card,38947,No
+1016,Male,No,38,409,One Year,Fiber Optic,Yes,Debit Card,15542,No
+1017,Female,No,57,505,Month-to-Month,No,Yes,UPI,28785,Yes
+1018,Female,No,27,1493,Two Year,No,No,UPI,40311,No
+1019,Female,No,55,903,One Year,DSL,No,UPI,49665,No
+1020,Male,No,33,886,Month-to-Month,No,Yes,Credit Card,29238,Yes
+1021,Female,No,68,484,One Year,No,Yes,Credit Card,32912,No
+1022,Male,No,66,915,One Year,Fiber Optic,Yes,Credit Card,60390,No
+1023,Female,No,10,962,Month-to-Month,DSL,No,UPI,9620,Yes
+1024,Female,No,5,1450,Month-to-Month,DSL,No,Cash,7250,No
+1025,Female,No,38,1147,Month-to-Month,DSL,No,Debit Card,43586,No
+1026,Female,No,13,580,One Year,No,No,UPI,7540,Yes
+1027,Female,No,31,659,Month-to-Month,DSL,Yes,Credit Card,20429,No
+1028,Female,No,47,1230,Two Year,No,Yes,Credit Card,57810,No
+1029,Female,No,52,228,One Year,No,Yes,UPI,11856,No
+1030,Female,No,56,1106,Month-to-Month,Fiber Optic,Yes,UPI,61936,Yes
+1031,Male,No,15,1256,One Year,Fiber Optic,Yes,Credit Card,18840,No
+1032,Male,No,29,1078,Month-to-Month,Fiber Optic,Yes,Cash,31262,No
+1033,Female,No,8,278,One Year,Fiber Optic,No,Credit Card,2224,Yes
+1034,Female,Yes,5,1146,One Year,Fiber Optic,No,Credit Card,5730,Yes
+1035,Female,No,29,658,Month-to-Month,No,Yes,UPI,19082,Yes
+1036,Male,Yes,47,769,Month-to-Month,No,Yes,Cash,36143,No
+1037,Female,No,68,937,Month-to-Month,DSL,No,Credit Card,63716,Yes
+1038,Male,No,45,715,Month-to-Month,No,No,Credit Card,32175,Yes
+1039,Male,No,2,1322,Month-to-Month,No,No,Debit Card,2644,No
+1040,Male,No,27,596,Month-to-Month,Fiber Optic,No,UPI,16092,Yes
+1041,Male,Yes,36,238,Two Year,No,Yes,Debit Card,8568,Yes
+1042,Male,Yes,36,1494,Month-to-Month,Fiber Optic,Yes,Debit Card,53784,Yes
+1043,Female,No,26,1086,Month-to-Month,DSL,Yes,Credit Card,28236,Yes
+1044,Female,No,43,996,One Year,DSL,Yes,UPI,42828,No
+1045,Female,Yes,27,356,Month-to-Month,No,Yes,Cash,9612,No
+1046,Female,No,69,1298,Two Year,DSL,No,Credit Card,89562,Yes
+1047,Female,No,20,1083,One Year,No,Yes,Cash,21660,Yes
+1048,Male,No,11,1353,One Year,DSL,No,Cash,14883,No
+1049,Female,No,38,1173,Month-to-Month,Fiber Optic,Yes,UPI,44574,No
+1050,Female,Yes,6,1307,Month-to-Month,Fiber Optic,Yes,Debit Card,7842,No
+1051,Male,Yes,72,1245,Month-to-Month,Fiber Optic,Yes,UPI,89640,No
+1052,Female,No,23,1048,Two Year,Fiber Optic,Yes,Cash,24104,No
+1053,Male,No,47,947,Month-to-Month,No,Yes,Credit Card,44509,No
+1054,Female,No,46,1188,Month-to-Month,DSL,No,Cash,54648,No
+1055,Male,No,12,220,Two Year,No,No,Credit Card,2640,No
+1056,Female,No,13,502,Month-to-Month,Fiber Optic,No,Credit Card,6526,No
+1057,Female,No,62,1068,Month-to-Month,No,Yes,UPI,66216,Yes
+1058,Male,No,60,283,Month-to-Month,DSL,Yes,Cash,16980,No
+1059,Male,No,43,1480,Two Year,No,No,Debit Card,63640,Yes
+1060,Male,No,68,769,Month-to-Month,DSL,Yes,Cash,52292,No
+1061,Male,No,5,1133,One Year,No,Yes,Cash,5665,No
+1062,Male,Yes,37,1385,One Year,DSL,No,Debit Card,51245,No
+1063,Male,Yes,72,1386,Month-to-Month,DSL,Yes,UPI,99792,Yes
+1064,Male,No,31,1208,One Year,Fiber Optic,No,Cash,37448,No
+1065,Male,No,9,992,Month-to-Month,DSL,Yes,Cash,8928,No
+1066,Female,No,51,991,Month-to-Month,Fiber Optic,No,Credit Card,50541,No
+1067,Female,No,29,1494,One Year,Fiber Optic,Yes,Cash,43326,No
+1068,Male,Yes,40,691,Two Year,Fiber Optic,Yes,Debit Card,27640,No
+1069,Female,Yes,41,407,One Year,No,No,Credit Card,16687,No
+1070,Female,No,11,1283,Month-to-Month,No,Yes,UPI,14113,Yes
+1071,Female,No,23,629,Month-to-Month,No,Yes,Credit Card,14467,No
+1072,Female,No,1,1184,Month-to-Month,No,No,Debit Card,1184,Yes
+1073,Male,No,46,719,Month-to-Month,DSL,Yes,Debit Card,33074,No
+1074,Female,No,21,790,Month-to-Month,DSL,No,Credit Card,16590,No
+1075,Male,No,36,1250,Month-to-Month,No,Yes,UPI,45000,No
+1076,Female,No,54,398,Month-to-Month,DSL,Yes,Credit Card,21492,Yes
+1077,Female,No,57,586,Month-to-Month,DSL,Yes,UPI,33402,No
+1078,Female,No,1,548,Month-to-Month,Fiber Optic,Yes,Credit Card,548,No
+1079,Male,No,63,1159,Month-to-Month,Fiber Optic,No,Debit Card,73017,No
+1080,Female,No,54,892,Two Year,Fiber Optic,Yes,Cash,48168,No
+1081,Male,No,55,577,Month-to-Month,Fiber Optic,No,Cash,31735,Yes
+1082,Female,No,40,1098,Two Year,DSL,Yes,UPI,43920,No
+1083,Male,Yes,15,1115,Two Year,No,Yes,UPI,16725,No
+1084,Female,Yes,21,726,Month-to-Month,DSL,Yes,UPI,15246,Yes
+1085,Male,Yes,47,1376,One Year,DSL,Yes,Debit Card,64672,No
+1086,Male,Yes,53,933,One Year,DSL,No,Credit Card,49449,No
+1087,Female,No,9,405,One Year,Fiber Optic,No,Debit Card,3645,No
+1088,Male,No,52,654,Month-to-Month,Fiber Optic,No,Cash,34008,No
+1089,Female,No,57,1496,Month-to-Month,Fiber Optic,No,UPI,85272,No
+1090,Female,Yes,26,1459,Month-to-Month,No,Yes,Credit Card,37934,Yes
+1091,Female,No,41,720,Month-to-Month,DSL,No,Cash,29520,Yes
+1092,Female,No,35,1216,One Year,No,No,Cash,42560,Yes
+1093,Female,Yes,63,1155,One Year,Fiber Optic,Yes,Cash,72765,Yes
+1094,Female,No,25,925,Month-to-Month,No,Yes,Debit Card,23125,No
+1095,Female,No,38,1213,One Year,DSL,Yes,UPI,46094,No
+1096,Female,No,2,700,Month-to-Month,DSL,Yes,Cash,1400,Yes
+1097,Female,No,7,316,Month-to-Month,Fiber Optic,No,UPI,2212,No
+1098,Female,Yes,34,585,Two Year,Fiber Optic,No,Debit Card,19890,No
+1099,Female,No,17,783,Month-to-Month,No,Yes,Cash,13311,No
+1100,Male,No,43,594,Month-to-Month,Fiber Optic,Yes,Debit Card,25542,No
+1101,Male,No,59,1287,Month-to-Month,Fiber Optic,Yes,Debit Card,75933,Yes
+1102,Female,No,51,920,Month-to-Month,DSL,No,UPI,46920,Yes
+1103,Female,No,54,271,Two Year,Fiber Optic,No,Cash,14634,Yes
+1104,Female,Yes,24,473,One Year,Fiber Optic,Yes,Debit Card,11352,No
+1105,Female,Yes,25,537,Two Year,DSL,Yes,Cash,13425,No
+1106,Female,No,71,806,One Year,DSL,No,UPI,57226,Yes
+1107,Female,Yes,52,365,Month-to-Month,No,Yes,Debit Card,18980,Yes
+1108,Female,No,70,210,Month-to-Month,Fiber Optic,Yes,UPI,14700,No
+1109,Female,No,33,928,One Year,DSL,No,Cash,30624,No
+1110,Male,No,49,1000,Month-to-Month,No,Yes,Cash,49000,No
+1111,Female,No,29,301,Two Year,No,No,UPI,8729,No
+1112,Male,No,63,978,Two Year,Fiber Optic,Yes,Credit Card,61614,No
+1113,Female,No,22,413,Month-to-Month,Fiber Optic,Yes,Debit Card,9086,No
+1114,Female,No,26,1311,Two Year,No,No,Cash,34086,No
+1115,Male,No,28,600,Two Year,DSL,No,Cash,16800,No
+1116,Female,No,49,787,One Year,No,Yes,Debit Card,38563,No
+1117,Male,No,71,1088,Month-to-Month,Fiber Optic,No,UPI,77248,Yes
+1118,Female,No,49,1269,Month-to-Month,DSL,Yes,UPI,62181,No
+1119,Female,Yes,20,791,Month-to-Month,DSL,Yes,UPI,15820,No
+1120,Male,Yes,63,1309,Month-to-Month,No,No,Credit Card,82467,Yes
+1121,Female,Yes,61,291,Month-to-Month,Fiber Optic,Yes,Credit Card,17751,No
+1122,Male,Yes,49,872,One Year,No,Yes,Cash,42728,No
+1123,Female,Yes,71,913,Month-to-Month,No,No,UPI,64823,Yes
+1124,Male,No,1,1135,One Year,No,No,Debit Card,1135,No
+1125,Male,Yes,13,441,Two Year,DSL,Yes,Cash,5733,No
+1126,Female,No,51,201,Two Year,DSL,No,Debit Card,10251,No
+1127,Female,No,56,424,Month-to-Month,Fiber Optic,No,Cash,23744,Yes
+1128,Male,Yes,62,1000,Two Year,Fiber Optic,No,Credit Card,62000,No
+1129,Female,No,32,788,Month-to-Month,No,No,Cash,25216,Yes
+1130,Female,No,30,315,Month-to-Month,No,Yes,Credit Card,9450,No
+1131,Female,Yes,29,1117,One Year,No,Yes,Cash,32393,Yes
+1132,Male,No,49,1326,Month-to-Month,Fiber Optic,Yes,UPI,64974,No
+1133,Male,No,45,393,Month-to-Month,DSL,No,Debit Card,17685,No
+1134,Male,No,30,1389,One Year,DSL,No,UPI,41670,No
+1135,Male,No,16,1070,Month-to-Month,No,No,Cash,17120,No
+1136,Male,No,40,289,Month-to-Month,No,No,Cash,11560,No
+1137,Male,No,19,321,Month-to-Month,No,No,Cash,6099,No
+1138,Male,Yes,18,342,One Year,No,No,Credit Card,6156,Yes
+1139,Male,No,1,1193,One Year,Fiber Optic,No,Debit Card,1193,No
+1140,Male,No,47,305,Month-to-Month,DSL,Yes,Debit Card,14335,Yes
+1141,Female,No,66,1086,Month-to-Month,No,Yes,Cash,71676,No
+1142,Male,No,38,627,Month-to-Month,Fiber Optic,No,Cash,23826,Yes
+1143,Female,No,51,516,Month-to-Month,No,No,Credit Card,26316,No
+1144,Female,No,63,834,One Year,No,No,UPI,52542,No
+1145,Female,No,4,208,Month-to-Month,DSL,Yes,UPI,832,No
+1146,Male,No,1,973,Month-to-Month,No,Yes,Debit Card,973,Yes
+1147,Male,No,8,1296,One Year,DSL,No,Credit Card,10368,No
+1148,Male,No,29,422,One Year,DSL,No,Cash,12238,No
+1149,Male,No,55,752,One Year,DSL,Yes,Debit Card,41360,No
+1150,Female,No,3,915,Month-to-Month,Fiber Optic,Yes,Credit Card,2745,Yes
+1151,Male,Yes,32,1487,Month-to-Month,Fiber Optic,Yes,UPI,47584,No
+1152,Male,No,10,1307,Month-to-Month,DSL,Yes,Credit Card,13070,No
+1153,Male,No,34,310,Month-to-Month,No,No,UPI,10540,No
+1154,Male,No,55,450,One Year,DSL,Yes,Credit Card,24750,No
+1155,Male,No,32,582,Two Year,No,Yes,Debit Card,18624,No
+1156,Female,No,50,206,One Year,DSL,No,UPI,10300,No
+1157,Male,No,7,658,One Year,No,Yes,Debit Card,4606,Yes
+1158,Female,Yes,8,1307,Month-to-Month,Fiber Optic,Yes,Debit Card,10456,Yes
+1159,Male,No,65,407,One Year,No,Yes,UPI,26455,Yes
+1160,Female,Yes,57,1099,Month-to-Month,DSL,No,UPI,62643,No
+1161,Male,No,67,221,Month-to-Month,Fiber Optic,Yes,Cash,14807,No
+1162,Male,No,59,609,Month-to-Month,No,No,Cash,35931,Yes
+1163,Female,No,72,1094,Month-to-Month,No,No,Cash,78768,No
+1164,Female,No,54,714,Month-to-Month,No,Yes,Debit Card,38556,Yes
+1165,Female,No,67,1350,Two Year,No,Yes,Debit Card,90450,No
+1166,Male,No,51,1008,Month-to-Month,No,Yes,Cash,51408,No
+1167,Female,No,8,1073,Month-to-Month,Fiber Optic,Yes,Debit Card,8584,Yes
+1168,Male,No,34,213,Month-to-Month,Fiber Optic,No,Debit Card,7242,Yes
+1169,Male,No,35,1170,One Year,Fiber Optic,Yes,UPI,40950,No
+1170,Female,No,32,1177,One Year,Fiber Optic,Yes,UPI,37664,No
+1171,Female,No,46,1213,One Year,DSL,Yes,Debit Card,55798,No
+1172,Male,No,16,1235,Month-to-Month,Fiber Optic,No,Cash,19760,No
+1173,Male,Yes,68,286,One Year,No,Yes,Credit Card,19448,No
+1174,Female,No,37,1108,Month-to-Month,No,Yes,Cash,40996,Yes
+1175,Female,Yes,54,1466,Two Year,Fiber Optic,No,Credit Card,79164,No
+1176,Female,No,14,321,One Year,No,No,Cash,4494,No
+1177,Male,No,55,1370,Month-to-Month,Fiber Optic,Yes,UPI,75350,No
+1178,Male,No,48,949,Month-to-Month,No,Yes,Debit Card,45552,Yes
+1179,Male,No,7,884,Month-to-Month,DSL,Yes,Debit Card,6188,No
+1180,Male,Yes,7,508,Month-to-Month,DSL,Yes,UPI,3556,No
+1181,Male,Yes,33,894,Month-to-Month,Fiber Optic,Yes,Credit Card,29502,No
+1182,Male,No,23,487,One Year,Fiber Optic,No,Credit Card,11201,No
+1183,Female,No,19,506,Month-to-Month,Fiber Optic,No,Credit Card,9614,No
+1184,Male,Yes,19,1113,Month-to-Month,No,Yes,UPI,21147,Yes
+1185,Male,Yes,36,861,Month-to-Month,Fiber Optic,Yes,Credit Card,30996,No
+1186,Male,No,29,748,Month-to-Month,DSL,No,UPI,21692,No
+1187,Female,Yes,60,511,Two Year,No,Yes,Cash,30660,No
+1188,Male,No,2,1072,Month-to-Month,Fiber Optic,Yes,Cash,2144,No
+1189,Male,No,1,1282,One Year,No,Yes,UPI,1282,No
+1190,Female,Yes,47,1123,Two Year,No,Yes,Debit Card,52781,No
+1191,Male,Yes,69,954,One Year,Fiber Optic,Yes,Cash,65826,No
+1192,Male,No,20,234,Two Year,No,No,Credit Card,4680,No
+1193,Male,No,11,644,Month-to-Month,DSL,Yes,UPI,7084,No
+1194,Male,No,2,292,Two Year,DSL,Yes,Credit Card,584,No
+1195,Male,No,67,1430,Month-to-Month,No,Yes,Credit Card,95810,Yes
+1196,Female,No,12,552,Month-to-Month,Fiber Optic,No,Debit Card,6624,No
+1197,Female,No,20,1102,One Year,No,No,Credit Card,22040,No
+1198,Female,No,5,1061,Two Year,DSL,No,Debit Card,5305,Yes
+1199,Male,No,37,358,Two Year,No,No,Cash,13246,No
+1200,Male,Yes,38,1156,Month-to-Month,No,Yes,UPI,43928,Yes
+1201,Male,No,9,223,Month-to-Month,DSL,No,Credit Card,2007,Yes
+1202,Female,No,53,603,Two Year,No,Yes,UPI,31959,Yes
+1203,Male,No,44,1004,Month-to-Month,No,Yes,Credit Card,44176,Yes
+1204,Male,No,24,715,One Year,Fiber Optic,No,UPI,17160,No
+1205,Female,Yes,30,931,Two Year,Fiber Optic,No,Credit Card,27930,No
+1206,Male,No,59,731,Month-to-Month,DSL,No,Credit Card,43129,Yes
+1207,Female,Yes,14,1155,Month-to-Month,DSL,No,Credit Card,16170,Yes
+1208,Female,No,9,351,Month-to-Month,DSL,No,Credit Card,3159,No
+1209,Female,Yes,40,1146,Month-to-Month,Fiber Optic,Yes,Credit Card,45840,No
+1210,Male,Yes,66,807,Two Year,DSL,No,Credit Card,53262,No
+1211,Male,Yes,25,619,Month-to-Month,DSL,No,Credit Card,15475,Yes
+1212,Male,No,22,1473,Two Year,DSL,No,Credit Card,32406,No
+1213,Male,No,4,1340,Month-to-Month,Fiber Optic,Yes,Credit Card,5360,Yes
+1214,Male,No,26,1065,Two Year,No,No,UPI,27690,No
+1215,Male,No,58,777,Month-to-Month,DSL,Yes,Debit Card,45066,Yes
+1216,Male,No,29,534,Month-to-Month,No,No,Credit Card,15486,No
+1217,Female,No,37,1131,Month-to-Month,DSL,No,Debit Card,41847,Yes
+1218,Male,No,70,494,One Year,No,Yes,Credit Card,34580,No
+1219,Female,No,18,954,One Year,Fiber Optic,No,Credit Card,17172,No
+1220,Male,No,42,385,Two Year,Fiber Optic,Yes,UPI,16170,No
+1221,Male,Yes,41,1469,Month-to-Month,DSL,Yes,Cash,60229,Yes
+1222,Male,No,38,836,Month-to-Month,No,Yes,Cash,31768,No
+1223,Female,Yes,34,1491,Month-to-Month,Fiber Optic,No,UPI,50694,Yes
+1224,Female,No,17,1460,Month-to-Month,DSL,No,Debit Card,24820,Yes
+1225,Female,No,37,729,Month-to-Month,DSL,No,Cash,26973,No
+1226,Female,No,25,220,Two Year,Fiber Optic,Yes,UPI,5500,No
+1227,Male,Yes,27,1110,Two Year,Fiber Optic,No,UPI,29970,No
+1228,Female,No,57,1066,Two Year,DSL,Yes,Cash,60762,No
+1229,Male,No,31,993,One Year,No,No,Debit Card,30783,No
+1230,Male,No,6,299,Month-to-Month,No,Yes,UPI,1794,Yes
+1231,Female,No,40,951,Month-to-Month,No,Yes,Credit Card,38040,No
+1232,Female,No,12,677,Month-to-Month,DSL,Yes,Debit Card,8124,No
+1233,Female,No,53,1139,Two Year,Fiber Optic,No,Debit Card,60367,No
+1234,Female,No,71,725,Month-to-Month,DSL,Yes,Cash,51475,No
+1235,Female,No,10,533,Month-to-Month,Fiber Optic,Yes,Cash,5330,No
+1236,Female,No,45,201,Month-to-Month,No,Yes,Credit Card,9045,No
+1237,Female,Yes,17,574,Month-to-Month,No,Yes,UPI,9758,No
+1238,Female,No,26,492,Two Year,Fiber Optic,Yes,Cash,12792,No
+1239,Male,No,62,1036,One Year,Fiber Optic,Yes,Cash,64232,No
+1240,Female,No,46,1204,Month-to-Month,DSL,No,Debit Card,55384,Yes
+1241,Female,No,64,752,Two Year,No,No,Cash,48128,No
+1242,Male,No,2,517,One Year,DSL,Yes,Cash,1034,No
+1243,Female,No,54,580,Month-to-Month,DSL,No,Cash,31320,No
+1244,Male,Yes,65,213,Month-to-Month,DSL,No,Cash,13845,Yes
+1245,Male,No,51,703,Month-to-Month,No,Yes,Debit Card,35853,No
+1246,Female,No,53,430,Month-to-Month,DSL,Yes,Credit Card,22790,No
+1247,Male,No,36,1307,Two Year,DSL,Yes,Credit Card,47052,No
+1248,Male,Yes,26,329,Month-to-Month,DSL,No,UPI,8554,Yes
+1249,Male,No,29,1037,Two Year,DSL,Yes,Cash,30073,No
+1250,Male,No,21,1368,Month-to-Month,DSL,No,Debit Card,28728,Yes
+1251,Female,No,11,1090,Month-to-Month,DSL,Yes,UPI,11990,No
+1252,Male,No,40,227,Month-to-Month,No,No,UPI,9080,Yes
+1253,Female,No,11,265,Month-to-Month,DSL,Yes,Credit Card,2915,Yes
+1254,Male,No,36,1386,Month-to-Month,Fiber Optic,Yes,Debit Card,49896,No
+1255,Male,No,59,1452,Two Year,DSL,No,Debit Card,85668,Yes
+1256,Male,Yes,39,460,Month-to-Month,DSL,No,Debit Card,17940,No
+1257,Male,No,54,659,One Year,No,No,Credit Card,35586,No
+1258,Female,No,55,500,Month-to-Month,No,No,Credit Card,27500,No
+1259,Female,No,24,1118,Month-to-Month,Fiber Optic,No,Credit Card,26832,No
+1260,Male,No,22,486,Month-to-Month,Fiber Optic,No,Credit Card,10692,No
+1261,Male,No,69,1233,One Year,No,Yes,Credit Card,85077,No
+1262,Female,No,56,829,Month-to-Month,No,No,Cash,46424,No
+1263,Male,No,33,469,Month-to-Month,DSL,Yes,Cash,15477,No
+1264,Male,No,36,791,One Year,No,Yes,Debit Card,28476,Yes
+1265,Male,Yes,20,1043,Month-to-Month,Fiber Optic,No,UPI,20860,No
+1266,Female,Yes,62,1061,Month-to-Month,DSL,Yes,Debit Card,65782,No
+1267,Female,No,26,1480,Month-to-Month,Fiber Optic,No,UPI,38480,No
+1268,Female,No,66,332,Two Year,DSL,No,Credit Card,21912,No
+1269,Male,No,40,1499,One Year,No,Yes,UPI,59960,No
+1270,Male,Yes,17,1171,Month-to-Month,Fiber Optic,Yes,Debit Card,19907,Yes
+1271,Female,No,1,712,Month-to-Month,DSL,No,Debit Card,712,No
+1272,Female,No,61,512,Two Year,DSL,No,UPI,31232,No
+1273,Female,No,43,775,One Year,No,Yes,Cash,33325,No
+1274,Female,No,42,1085,Month-to-Month,No,Yes,Credit Card,45570,No
+1275,Male,No,25,1344,Two Year,No,Yes,Credit Card,33600,No
+1276,Female,No,39,1330,Month-to-Month,Fiber Optic,Yes,Debit Card,51870,No
+1277,Male,No,35,886,Month-to-Month,DSL,No,Cash,31010,Yes
+1278,Female,No,3,1427,One Year,No,No,UPI,4281,Yes
+1279,Male,Yes,44,364,Month-to-Month,Fiber Optic,No,Credit Card,16016,Yes
+1280,Female,No,51,504,Two Year,Fiber Optic,No,Cash,25704,No
+1281,Female,No,12,355,One Year,Fiber Optic,Yes,Credit Card,4260,No
+1282,Female,No,19,819,One Year,No,Yes,Cash,15561,Yes
+1283,Female,No,44,1474,Month-to-Month,No,No,Cash,64856,No
+1284,Male,No,59,1156,Month-to-Month,DSL,No,Debit Card,68204,Yes
+1285,Female,No,49,533,Month-to-Month,DSL,No,Credit Card,26117,No
+1286,Male,No,61,1168,One Year,No,No,UPI,71248,No
+1287,Male,No,17,710,Month-to-Month,Fiber Optic,No,Debit Card,12070,No
+1288,Male,No,57,1243,Month-to-Month,Fiber Optic,No,Debit Card,70851,Yes
+1289,Male,No,55,481,One Year,Fiber Optic,No,UPI,26455,No
+1290,Female,Yes,47,996,Month-to-Month,DSL,No,Debit Card,46812,Yes
+1291,Male,No,12,1224,One Year,Fiber Optic,No,Cash,14688,Yes
+1292,Male,No,62,318,Month-to-Month,DSL,Yes,Cash,19716,Yes
+1293,Male,No,8,1258,Two Year,DSL,No,Credit Card,10064,No
+1294,Female,No,21,397,Month-to-Month,Fiber Optic,Yes,Credit Card,8337,No
+1295,Female,No,70,684,Month-to-Month,Fiber Optic,Yes,UPI,47880,No
+1296,Female,No,72,1282,Month-to-Month,No,No,Credit Card,92304,Yes
+1297,Female,Yes,25,1036,Month-to-Month,No,No,Cash,25900,No
+1298,Male,No,12,1384,One Year,Fiber Optic,Yes,UPI,16608,No
+1299,Male,No,15,1208,One Year,DSL,Yes,UPI,18120,No
+1300,Female,No,59,890,One Year,DSL,No,Credit Card,52510,No
+1301,Male,No,26,1429,Month-to-Month,DSL,Yes,Cash,37154,No
+1302,Male,No,26,1235,Month-to-Month,DSL,No,UPI,32110,No
+1303,Male,No,47,689,Month-to-Month,DSL,No,Cash,32383,Yes
+1304,Female,No,32,475,One Year,No,No,Cash,15200,No
+1305,Female,No,10,892,Two Year,Fiber Optic,Yes,Cash,8920,No
+1306,Male,No,16,441,Month-to-Month,No,Yes,Credit Card,7056,No
+1307,Female,Yes,71,1439,Month-to-Month,DSL,No,Debit Card,102169,No
+1308,Female,Yes,17,1474,One Year,DSL,Yes,Debit Card,25058,No
+1309,Female,No,23,325,Two Year,DSL,Yes,UPI,7475,No
+1310,Female,No,26,416,One Year,DSL,Yes,Cash,10816,No
+1311,Female,No,7,1408,Two Year,Fiber Optic,Yes,Credit Card,9856,No
+1312,Male,No,14,1262,Month-to-Month,DSL,Yes,Cash,17668,Yes
+1313,Female,Yes,7,1446,Month-to-Month,Fiber Optic,Yes,Cash,10122,Yes
+1314,Male,Yes,9,1407,Two Year,DSL,Yes,Credit Card,12663,No
+1315,Male,No,48,694,One Year,Fiber Optic,No,Debit Card,33312,Yes
+1316,Female,No,72,626,Month-to-Month,No,Yes,Cash,45072,Yes
+1317,Male,No,59,1401,One Year,DSL,Yes,Cash,82659,No
+1318,Male,No,39,1118,Two Year,Fiber Optic,Yes,Debit Card,43602,No
+1319,Male,No,18,350,One Year,No,Yes,Credit Card,6300,No
+1320,Female,No,59,583,One Year,DSL,Yes,UPI,34397,No
+1321,Female,No,17,507,Month-to-Month,DSL,Yes,Debit Card,8619,No
+1322,Male,No,14,945,Month-to-Month,DSL,Yes,UPI,13230,No
+1323,Female,No,31,1091,Month-to-Month,Fiber Optic,Yes,UPI,33821,No
+1324,Female,No,24,574,Two Year,Fiber Optic,No,Debit Card,13776,No
+1325,Female,No,60,1231,Two Year,No,Yes,Cash,73860,No
+1326,Female,No,45,328,Two Year,Fiber Optic,Yes,UPI,14760,No
+1327,Male,Yes,3,1214,Month-to-Month,Fiber Optic,Yes,UPI,3642,No
+1328,Male,No,37,868,One Year,DSL,Yes,Credit Card,32116,No
+1329,Female,No,43,716,One Year,DSL,No,Cash,30788,No
+1330,Female,No,40,285,One Year,DSL,No,UPI,11400,No
+1331,Male,No,55,1398,One Year,DSL,No,Credit Card,76890,No
+1332,Male,No,39,1416,Two Year,DSL,No,Cash,55224,Yes
+1333,Female,No,15,510,Month-to-Month,DSL,No,Debit Card,7650,No
+1334,Male,No,4,1342,Month-to-Month,DSL,No,Debit Card,5368,No
+1335,Female,No,25,1441,Month-to-Month,No,No,Credit Card,36025,No
+1336,Female,No,13,626,Month-to-Month,No,No,Debit Card,8138,No
+1337,Male,Yes,33,313,One Year,No,No,UPI,10329,No
+1338,Male,Yes,16,1368,One Year,No,No,Cash,21888,No
+1339,Female,Yes,42,502,Month-to-Month,DSL,No,UPI,21084,No
+1340,Female,Yes,66,943,Month-to-Month,No,No,UPI,62238,Yes
+1341,Male,Yes,55,787,One Year,DSL,No,Debit Card,43285,No
+1342,Female,No,42,1186,Month-to-Month,No,No,UPI,49812,No
+1343,Male,Yes,34,544,Month-to-Month,Fiber Optic,No,Debit Card,18496,No
+1344,Female,No,30,1013,Month-to-Month,No,No,Cash,30390,No
+1345,Male,No,13,1000,Month-to-Month,No,Yes,Cash,13000,No
+1346,Male,No,13,1224,Month-to-Month,DSL,No,UPI,15912,No
+1347,Male,No,18,1370,Month-to-Month,No,Yes,Credit Card,24660,No
+1348,Female,Yes,32,1276,Month-to-Month,Fiber Optic,No,Debit Card,40832,No
+1349,Female,Yes,39,1292,Two Year,DSL,No,Debit Card,50388,No
+1350,Male,Yes,46,560,Month-to-Month,DSL,Yes,UPI,25760,No
+1351,Female,Yes,29,1443,One Year,No,No,Debit Card,41847,Yes
+1352,Male,No,62,1209,Month-to-Month,DSL,Yes,Debit Card,74958,No
+1353,Male,Yes,62,903,Month-to-Month,DSL,Yes,Credit Card,55986,No
+1354,Female,Yes,57,774,One Year,DSL,Yes,Credit Card,44118,No
+1355,Female,Yes,16,1384,Month-to-Month,DSL,No,UPI,22144,No
+1356,Male,No,56,1312,Month-to-Month,DSL,No,Credit Card,73472,No
+1357,Female,No,10,887,One Year,DSL,No,UPI,8870,No
+1358,Female,No,30,980,One Year,Fiber Optic,Yes,Cash,29400,No
+1359,Male,No,25,784,Month-to-Month,No,Yes,UPI,19600,Yes
+1360,Male,No,5,788,Month-to-Month,Fiber Optic,No,Cash,3940,Yes
+1361,Female,Yes,65,1382,One Year,DSL,No,UPI,89830,No
+1362,Male,No,49,688,Month-to-Month,DSL,No,Debit Card,33712,No
+1363,Male,No,3,1170,One Year,No,No,Credit Card,3510,No
+1364,Female,Yes,45,1325,One Year,Fiber Optic,No,Cash,59625,No
+1365,Male,No,14,693,Two Year,No,Yes,UPI,9702,No
+1366,Male,No,30,218,Month-to-Month,Fiber Optic,Yes,Credit Card,6540,No
+1367,Female,Yes,68,596,Two Year,DSL,Yes,UPI,40528,Yes
+1368,Female,No,18,1200,Month-to-Month,No,No,Credit Card,21600,Yes
+1369,Male,No,62,1050,Month-to-Month,No,Yes,Credit Card,65100,No
+1370,Male,No,37,1021,Month-to-Month,DSL,Yes,UPI,37777,Yes
+1371,Female,Yes,25,654,One Year,No,Yes,Cash,16350,No
+1372,Female,No,48,924,Month-to-Month,Fiber Optic,Yes,Cash,44352,Yes
+1373,Female,No,65,1288,Month-to-Month,Fiber Optic,Yes,Debit Card,83720,Yes
+1374,Female,No,53,1299,Month-to-Month,Fiber Optic,No,Credit Card,68847,No
+1375,Male,No,15,910,Two Year,Fiber Optic,Yes,Debit Card,13650,No
+1376,Female,No,49,342,One Year,DSL,No,Debit Card,16758,No
+1377,Female,No,68,1116,One Year,No,No,UPI,75888,No
+1378,Male,No,12,1027,Month-to-Month,Fiber Optic,No,UPI,12324,No
+1379,Female,Yes,59,804,Month-to-Month,DSL,No,UPI,47436,No
+1380,Male,No,37,504,One Year,No,No,Credit Card,18648,No
+1381,Female,No,61,935,Month-to-Month,No,Yes,UPI,57035,No
+1382,Female,No,43,490,Month-to-Month,DSL,Yes,UPI,21070,No
+1383,Female,No,70,301,One Year,DSL,No,Credit Card,21070,No
+1384,Male,No,39,1490,Two Year,Fiber Optic,No,Credit Card,58110,No
+1385,Male,Yes,56,1066,One Year,No,No,Cash,59696,Yes
+1386,Female,No,63,1167,One Year,No,Yes,UPI,73521,No
+1387,Male,No,46,1173,Two Year,DSL,No,UPI,53958,Yes
+1388,Male,No,11,1041,Month-to-Month,No,Yes,UPI,11451,No
+1389,Male,No,62,1161,One Year,Fiber Optic,No,Cash,71982,No
+1390,Male,No,25,1141,Two Year,No,Yes,UPI,28525,No
+1391,Male,Yes,71,1226,Month-to-Month,DSL,No,Cash,87046,Yes
+1392,Male,No,52,284,One Year,DSL,Yes,Debit Card,14768,No
+1393,Female,No,4,527,One Year,Fiber Optic,No,Cash,2108,Yes
+1394,Female,No,59,1015,One Year,Fiber Optic,Yes,Debit Card,59885,No
+1395,Male,Yes,72,653,One Year,No,Yes,UPI,47016,No
+1396,Female,No,20,828,Two Year,No,Yes,Debit Card,16560,No
+1397,Female,No,63,1444,One Year,DSL,Yes,Cash,90972,No
+1398,Female,No,54,1377,Month-to-Month,Fiber Optic,Yes,Credit Card,74358,No
+1399,Female,No,57,864,Two Year,Fiber Optic,Yes,Debit Card,49248,No
+1400,Male,No,41,211,Month-to-Month,Fiber Optic,Yes,Debit Card,8651,No
+1401,Female,Yes,3,1356,Month-to-Month,No,No,UPI,4068,Yes
+1402,Female,No,6,503,Month-to-Month,Fiber Optic,No,Cash,3018,Yes
+1403,Male,No,5,1174,Month-to-Month,DSL,No,Debit Card,5870,Yes
+1404,Male,No,5,982,Month-to-Month,DSL,No,Debit Card,4910,No
+1405,Female,No,54,242,Two Year,No,No,Debit Card,13068,No
+1406,Female,Yes,47,1143,One Year,No,Yes,Debit Card,53721,No
+1407,Female,No,49,542,One Year,Fiber Optic,Yes,Credit Card,26558,No
+1408,Female,No,9,697,Month-to-Month,No,Yes,Cash,6273,Yes
+1409,Female,No,20,563,Two Year,DSL,Yes,UPI,11260,No
+1410,Female,No,61,1090,Two Year,Fiber Optic,Yes,UPI,66490,No
+1411,Male,No,35,626,One Year,DSL,No,Credit Card,21910,Yes
+1412,Female,No,50,1204,Month-to-Month,Fiber Optic,No,Cash,60200,Yes
+1413,Female,No,62,220,Month-to-Month,No,No,Debit Card,13640,No
+1414,Male,No,17,606,Month-to-Month,Fiber Optic,No,Credit Card,10302,Yes
+1415,Male,Yes,3,818,Month-to-Month,Fiber Optic,Yes,Cash,2454,No
+1416,Male,Yes,32,1214,Month-to-Month,DSL,Yes,Debit Card,38848,Yes
+1417,Male,No,13,535,Two Year,DSL,Yes,Credit Card,6955,No
+1418,Female,Yes,68,1340,Month-to-Month,Fiber Optic,No,Cash,91120,Yes
+1419,Female,Yes,14,1347,Month-to-Month,No,Yes,UPI,18858,Yes
+1420,Female,No,11,598,Month-to-Month,No,No,UPI,6578,No
+1421,Female,Yes,56,992,Month-to-Month,DSL,Yes,Cash,55552,No
+1422,Female,No,67,914,Month-to-Month,No,Yes,UPI,61238,No
+1423,Female,Yes,29,250,Month-to-Month,DSL,No,Cash,7250,No
+1424,Male,No,9,523,Month-to-Month,No,Yes,Debit Card,4707,No
+1425,Female,No,67,988,One Year,Fiber Optic,Yes,Cash,66196,No
+1426,Male,No,25,340,Two Year,DSL,No,Debit Card,8500,No
+1427,Male,Yes,42,669,Month-to-Month,DSL,Yes,Credit Card,28098,No
+1428,Female,No,9,986,Month-to-Month,Fiber Optic,No,Cash,8874,No
+1429,Male,No,40,1163,Two Year,DSL,Yes,Credit Card,46520,No
+1430,Female,No,25,1207,Month-to-Month,No,Yes,UPI,30175,No
+1431,Male,No,5,572,Month-to-Month,No,Yes,Debit Card,2860,Yes
+1432,Female,No,11,693,Two Year,DSL,Yes,Cash,7623,No
+1433,Male,Yes,59,950,Month-to-Month,No,Yes,Credit Card,56050,No
+1434,Female,No,38,1379,One Year,DSL,Yes,Debit Card,52402,No
+1435,Female,No,72,490,One Year,Fiber Optic,Yes,Debit Card,35280,No
+1436,Female,No,5,1367,Month-to-Month,DSL,Yes,UPI,6835,No
+1437,Female,No,48,305,Month-to-Month,Fiber Optic,No,UPI,14640,No
+1438,Female,No,18,869,One Year,No,No,Debit Card,15642,No
+1439,Male,No,70,201,Month-to-Month,Fiber Optic,Yes,Debit Card,14070,Yes
+1440,Male,Yes,37,788,Month-to-Month,No,Yes,Cash,29156,No
+1441,Male,No,60,843,One Year,DSL,No,Debit Card,50580,No
+1442,Female,No,48,289,Month-to-Month,No,Yes,Cash,13872,No
+1443,Male,No,28,549,Month-to-Month,DSL,Yes,Debit Card,15372,No
+1444,Female,No,69,1486,Two Year,DSL,No,UPI,102534,No
+1445,Female,Yes,40,1331,Month-to-Month,Fiber Optic,Yes,Cash,53240,No
+1446,Male,No,45,1262,Two Year,Fiber Optic,Yes,Credit Card,56790,No
+1447,Male,No,62,1108,One Year,Fiber Optic,No,UPI,68696,No
+1448,Female,No,58,358,One Year,Fiber Optic,Yes,Cash,20764,No
+1449,Male,Yes,67,1158,Month-to-Month,No,Yes,Cash,77586,No
+1450,Female,No,56,511,Two Year,No,No,Credit Card,28616,No
+1451,Female,No,40,1464,Month-to-Month,No,Yes,Cash,58560,No
+1452,Female,Yes,40,644,One Year,DSL,No,Debit Card,25760,No
+1453,Female,No,33,497,Month-to-Month,No,Yes,Credit Card,16401,No
+1454,Female,Yes,6,1151,Month-to-Month,No,Yes,UPI,6906,No
+1455,Male,Yes,19,235,Month-to-Month,No,No,UPI,4465,Yes
+1456,Male,No,40,1307,Two Year,Fiber Optic,No,Debit Card,52280,No
+1457,Female,No,59,1395,Two Year,No,Yes,UPI,82305,No
+1458,Female,No,59,758,Month-to-Month,DSL,No,Cash,44722,No
+1459,Male,No,48,1090,Month-to-Month,Fiber Optic,No,Cash,52320,No
+1460,Male,No,41,340,One Year,DSL,Yes,Debit Card,13940,No
+1461,Female,No,13,1086,Month-to-Month,No,Yes,UPI,14118,No
+1462,Male,No,45,1341,Month-to-Month,Fiber Optic,Yes,UPI,60345,No
+1463,Female,No,53,1500,One Year,DSL,No,Debit Card,79500,Yes
+1464,Male,No,42,925,Month-to-Month,No,No,Credit Card,38850,Yes
+1465,Female,No,63,1443,Two Year,DSL,No,UPI,90909,No
+1466,Male,No,27,1249,Month-to-Month,DSL,No,Credit Card,33723,Yes
+1467,Female,No,38,720,Month-to-Month,DSL,Yes,UPI,27360,No
+1468,Male,No,60,209,Month-to-Month,No,No,UPI,12540,No
+1469,Male,Yes,7,1183,One Year,No,Yes,UPI,8281,No
+1470,Female,No,5,577,Month-to-Month,DSL,No,UPI,2885,No
+1471,Male,No,45,881,One Year,Fiber Optic,Yes,Cash,39645,No
+1472,Female,Yes,58,783,Month-to-Month,Fiber Optic,Yes,Credit Card,45414,No
+1473,Male,Yes,31,351,Two Year,No,Yes,Credit Card,10881,No
+1474,Female,No,23,919,Month-to-Month,No,No,UPI,21137,Yes
+1475,Male,No,42,1272,Month-to-Month,No,Yes,UPI,53424,No
+1476,Female,No,10,1377,One Year,No,Yes,Credit Card,13770,No
+1477,Male,Yes,32,1058,Month-to-Month,No,No,Cash,33856,No
+1478,Female,No,53,249,Month-to-Month,Fiber Optic,Yes,Debit Card,13197,No
+1479,Male,No,30,863,Two Year,No,No,Debit Card,25890,Yes
+1480,Female,Yes,39,730,Month-to-Month,DSL,No,Credit Card,28470,No
+1481,Female,Yes,31,1283,One Year,DSL,Yes,UPI,39773,No
+1482,Female,No,2,1390,Month-to-Month,Fiber Optic,Yes,UPI,2780,No
+1483,Male,No,12,1425,One Year,DSL,No,Cash,17100,No
+1484,Female,No,39,1056,Month-to-Month,Fiber Optic,Yes,Debit Card,41184,No
+1485,Male,No,66,345,Month-to-Month,Fiber Optic,No,Cash,22770,No
+1486,Female,No,13,1114,Two Year,DSL,No,Debit Card,14482,No
+1487,Male,No,46,1192,One Year,No,No,Credit Card,54832,No
+1488,Female,No,27,441,Month-to-Month,DSL,Yes,Debit Card,11907,No
+1489,Male,No,17,780,Month-to-Month,DSL,No,Cash,13260,Yes
+1490,Male,No,60,886,Two Year,Fiber Optic,Yes,Cash,53160,No
+1491,Female,No,64,682,Month-to-Month,DSL,Yes,Cash,43648,No
+1492,Male,No,35,1331,One Year,Fiber Optic,Yes,Credit Card,46585,No
+1493,Male,No,70,1449,One Year,No,Yes,Debit Card,101430,No
+1494,Female,No,30,872,Month-to-Month,No,No,Debit Card,26160,No
+1495,Male,No,71,830,Month-to-Month,No,Yes,Cash,58930,No
+1496,Male,No,63,860,One Year,DSL,No,Debit Card,54180,No
+1497,Male,No,28,861,Month-to-Month,Fiber Optic,No,UPI,24108,Yes
+1498,Female,No,60,1004,Month-to-Month,No,Yes,UPI,60240,Yes
+1499,Male,No,37,618,Two Year,Fiber Optic,No,UPI,22866,Yes
+1500,Female,No,22,1187,One Year,Fiber Optic,No,Debit Card,26114,No
